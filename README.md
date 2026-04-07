@@ -61,14 +61,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhaskar-phaneendra-t&show_icons=true&theme=tokyonight" />
-</p>
-
----
-
 ## 🤝 Connect with Me
 
 <p align="center">
@@ -85,4 +77,3 @@
 
 ---
 
-⭐️ *Focused on building reliable, scalable, and production-ready AI systems*
